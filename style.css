@@ -1,4 +1,3 @@
-/* Tema proprie peste Bootstrap: doar culori, fonturi și detalii de card */
 :root {
     --cafea: #4a2c1d;
     --caramel: #b5651d;
@@ -24,7 +23,6 @@ body {
     border-color: #e3d5c3 !important;
 }
 
-/* Exercițiul 2: completări la .card din Bootstrap */
 .product {
     width: 240px;
     border: none;
