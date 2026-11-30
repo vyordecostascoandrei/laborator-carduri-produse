@@ -1,103 +1,61 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+/* Tema proprie peste Bootstrap: doar culori, fonturi și detalii de card */
+:root {
+    --cafea: #4a2c1d;
+    --caramel: #b5651d;
+    --crem: #f4efe6;
+    --crem-deschis: #fffaf2;
 }
 
 body {
     font-family: Verdana, Geneva, sans-serif;
-    background-color: #f4efe6;
-    color: #2b211b;
-    padding: 40px 24px;
+    background-color: var(--crem);
 }
 
-.page-header {
-    text-align: center;
-    margin-bottom: 32px;
-}
-
-.page-header h1 {
+.page-title,
+.card-title {
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 32px;
-    color: #4a2c1d;
-    margin-bottom: 6px;
+    color: var(--cafea);
 }
 
-.subtitle {
-    font-size: 14px;
-    color: #8a6f5c;
-}
-
-/* Exercițiul 3: Alinierea cardurilor cu Flexbox */
 .products {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    align-items: stretch;
-    gap: 32px;
     max-width: 960px;
     margin: 0 auto;
-    padding: 36px 24px;
-    background-color: #fffaf2;
-    border: 1px solid #e3d5c3;
-    border-radius: 6px;
+    background-color: var(--crem-deschis);
+    border-color: #e3d5c3 !important;
 }
 
-/* Exercițiul 2: Stilizarea cardurilor */
+/* Exercițiul 2: completări la .card din Bootstrap */
 .product {
-    display: flex;
-    flex-direction: column;
     width: 240px;
-    background-color: #ffffff;
-    padding: 20px;
-    border-top: 5px solid #b5651d;
+    border: none;
+    border-top: 5px solid var(--caramel);
     border-radius: 4px;
-    box-shadow: 0 8px 20px rgba(74, 44, 29, 0.12);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .product:hover {
     transform: translateY(-6px);
-    box-shadow: 0 14px 28px rgba(74, 44, 29, 0.2);
+    box-shadow: 0 14px 28px rgba(74, 44, 29, 0.2) !important;
 }
 
-.product img {
-    width: 100%;
+.product .card-img-top {
     height: 170px;
     object-fit: cover;
-    margin-bottom: 16px;
-    background-color: #efe6da;
-}
-
-.product-title {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 19px;
-    color: #4a2c1d;
-    margin-bottom: 10px;
+    border-radius: 0;
 }
 
 .product-price {
-    font-size: 17px;
-    font-weight: bold;
-    color: #b5651d;
-    margin-bottom: 18px;
+    color: var(--caramel);
 }
 
-.product-btn {
-    margin-top: auto;
-    display: block;
-    text-align: center;
-    text-decoration: none;
-    font-size: 14px;
-    letter-spacing: 0.5px;
-    color: #4a2c1d;
-    padding: 10px 0;
-    border: 2px solid #4a2c1d;
+.btn-product {
+    color: var(--cafea);
+    border: 2px solid var(--cafea);
     border-radius: 0;
-    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.product-btn:hover {
-    background-color: #4a2c1d;
-    color: #fffaf2;
+.btn-product:hover,
+.btn-product:focus-visible {
+    background-color: var(--cafea);
+    color: var(--crem-deschis);
 }
